@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Valid columns, records and timestamps",160 sensor records validated,PASS,practice-data.csv
+T02,Missing or empty input,Empty input should be detected,No sensor records found,PASS,empty-input.csv
+T03,Constraint violation,Invalid timestamp should be detected,Invalid timestamp format,PASS,invalid-input.csv

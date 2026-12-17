@@ -1,0 +1,2 @@
+timestamp,sensor_id,watts,voltage,status
+INVALID_DATE,SENSOR-001,368,9,open
